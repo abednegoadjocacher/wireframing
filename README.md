@@ -22,7 +22,7 @@ A wireframe is a simple visual guide that represents the skeletal framework of a
     - _For example_: In a login page wireframe__
     - Login” button
     - What message is a page conveying?
-# Types of wireframes
+# Types of Wireframes
 - Low-Fidelity Wireframes: Simple sketches or basic digital layouts focusing on overall structure and functionality without detailed design.
     - Low-Fidelity Wireframee is used when you you are trying to put out your idea first.
     - This gets all the stakeholders on the same page, force a group decision, or validate your plan.
